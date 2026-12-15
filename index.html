@@ -636,6 +636,12 @@ if(MINIS.show){
   $("#minisList").innerHTML=MINIS.bullets.map(b=>`<li>${esc(b)}</li>`).join("");
 }
 
+// Open every outside link (socials, Pixieset, booking, journal links) in a new tab
+document.addEventListener("click",e=>{
+  const a=e.target.closest("a[href]"); if(!a) return;
+  if(/^https?:/i.test(a.href) && a.host!==location.host){ a.target="_blank"; a.rel="noopener"; }
+});
+
 // Socials
 const liveSocials = SOCIALS.filter(s=>s.url);
 document.querySelectorAll("[data-socials]").forEach(el=>el.innerHTML = liveSocials.map(s=>`<a href="${esc(s.url)}" rel="noopener">${esc(s.name)}</a>`).join(""));
