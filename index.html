@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Midnight Fuel Media</title>
-<meta name="description" content="Midnight Fuel Media is Shlee Reilly's photography studio in Edmonton, Alberta: drift and motorsports, car + owner sessions, headshots, and glamour and boudoir portraits.">
+<meta name="description" content="Midnight Fuel Media is a photography studio in Edmonton, Alberta: drift and motorsports, car + owner sessions, headshots, and glamour and boudoir portraits.">
 <link rel="icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -264,7 +264,7 @@ footer.site a:hover{color:var(--red)}
     <div class="wrap about">
       <div class="portrait">
         <span class="swap">Your portrait here</span>
-        <img src="images/shlee.jpg" alt="Shlee Reilly, photographer and owner of Midnight Fuel Media" onerror="this.remove()" onload="this.previousElementSibling.remove()">
+        <img src="images/shlee.jpg" alt="Shlee, photographer and owner of Midnight Fuel Media" onerror="this.remove()" onload="this.previousElementSibling.remove()">
       </div>
       <div>
         <p class="eyebrow">Behind the camera</p>
@@ -341,7 +341,7 @@ footer.site a:hover{color:var(--red)}
     <div class="wrap about">
       <div class="portrait">
         <span class="swap">Your portrait here</span>
-        <img src="images/shlee.jpg" alt="Shlee Reilly, photographer and owner of Midnight Fuel Media" onerror="this.remove()" onload="this.previousElementSibling.remove()">
+        <img src="images/shlee.jpg" alt="Shlee, photographer and owner of Midnight Fuel Media" onerror="this.remove()" onload="this.previousElementSibling.remove()">
       </div>
       <div>
         <p class="eyebrow">About the owner</p>
@@ -421,7 +421,7 @@ footer.site a:hover{color:var(--red)}
   <div class="wrap">
     <div>
       <p class="tag">Built in the dark.<br><em>Made to be seen.</em></p>
-      <p class="mute" style="font-size:14px;margin-top:16px;max-width:40ch">Midnight Fuel Media is Shlee Reilly's photography studio in Edmonton, Alberta.</p>
+      <p class="mute" style="font-size:14px;margin-top:16px;max-width:40ch">Midnight Fuel Media is a photography studio in Edmonton, Alberta.</p>
     </div>
     <div>
       <h4>Galleries</h4>
@@ -678,7 +678,7 @@ function route(){
   if(hash.startsWith("post-")){
     const p=POSTS.find(x=>"post-"+x.slug===hash);
     if(p){ view="post"; nav="journal";
-      $("#postBody").innerHTML=`<a class="back" href="#journal">← Journal</a><p class="eyebrow" style="margin-top:32px">${esc(p.cat)}</p><h1>${esc(p.title)}</h1><p class="meta">${fmtDate(p.date)} · ${p.read} read · By Shlee Reilly</p>${p.body}<div class="post-end"><span class="mute">Ready for your session?</span><a class="btn" href="#book">Book a session</a></div>`;
+      $("#postBody").innerHTML=`<a class="back" href="#journal">← Journal</a><p class="eyebrow" style="margin-top:32px">${esc(p.cat)}</p><h1>${esc(p.title)}</h1><p class="meta">${fmtDate(p.date)} · ${p.read} read · By Shlee</p>${p.body}<div class="post-end"><span class="mute">Ready for your session?</span><a class="btn" href="#book">Book a session</a></div>`;
     }
   }
   document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id==="view-"+view));
