@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Midnight Fuel Media</title>
-<meta name="description" content="Midnight Fuel Media is an Edmonton automotive creative studio: photography, video, social media management and paid ads for shops, builders and the Alberta car community.">
+<meta name="description" content="Midnight Fuel Media is Shlee Reilly's photography studio in Edmonton, Alberta: drift and motorsports, car + owner sessions, headshots, and glamour and boudoir portraits.">
 <link rel="icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Single-theme by choice: the brand lives on black. Layout: wide margins, hard left alignment, thin red rules as the only ornament. */
+/* Single-theme by choice: the brand lives on black. Layout: photos first, wide margins, hard left alignment, thin red rules as the only ornament. */
 :root{
   --ink:#0A0A0B;
   --panel:#131315;
@@ -20,7 +20,7 @@
   --red:#E10600;
   --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
   --body:"Montserrat",Arial,Helvetica,sans-serif;
-  --wrap:1180px;
+  --wrap:1240px;
   color-scheme:dark;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -29,22 +29,22 @@ html{scroll-behavior:smooth}
 body{background:var(--ink);color:var(--bone);font-family:var(--body);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit}
+[hidden]{display:none!important}
 :focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
-h1,h2,h3,.display{font-family:var(--display);text-transform:uppercase;letter-spacing:.01em;line-height:.95;text-wrap:balance;font-weight:700}
+h1,h2,h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.01em;line-height:.95;text-wrap:balance;font-weight:700}
 .eyebrow{font-family:var(--display);font-weight:600;font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
 .mute{color:var(--mute)}
-.rule{width:48px;height:2px;background:var(--red);border:0}
 
 /* Header */
 header.site{position:sticky;top:0;z-index:20;background:rgba(10,10,11,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand svg,.brand .logo{width:44px;height:44px;flex:none;object-fit:contain}
-.brand span{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:.08em;text-transform:uppercase}
+.brand .logo,.brand svg{width:44px;height:44px;flex:none;object-fit:contain}
+.brand span{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 .brand span b{color:var(--red);font-weight:700}
-nav.main{display:flex;gap:24px;align-items:center}
-nav.main a{font-family:var(--display);font-weight:600;font-size:16px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--mute);padding:6px 0;border-bottom:2px solid transparent;transition:color .2s}
+nav.main{display:flex;gap:28px;align-items:center}
+nav.main a{font-family:var(--display);font-weight:600;font-size:16px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--mute);padding:6px 0;border-bottom:2px solid transparent;transition:color .2s;white-space:nowrap}
 nav.main a:hover{color:var(--bone)}
 nav.main a[aria-current="page"]{color:var(--bone);border-bottom-color:var(--red)}
 .btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:600;font-size:16px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:14px 26px;border:1px solid var(--red);background:var(--red);color:#fff;cursor:pointer;transition:background .2s,color .2s}
@@ -53,7 +53,7 @@ nav.main a[aria-current="page"]{color:var(--bone);border-bottom-color:var(--red)
 .btn.ghost:hover{border-color:var(--bone)}
 nav.main .btn{padding:10px 18px;color:#fff;border-bottom:1px solid var(--red)}
 .menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--bone);font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;cursor:pointer}
-@media (max-width:1180px){
+@media (max-width:900px){
   .menu-toggle{display:block}
   nav.main{position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:4px;padding:16px 24px 24px;background:var(--ink);border-bottom:1px solid var(--line);display:none}
   nav.main.open{display:flex}
@@ -64,10 +64,13 @@ nav.main .btn{padding:10px 18px;color:#fff;border-bottom:1px solid var(--red)}
 .view.active{display:block}
 section{padding:96px 0}
 section + section{border-top:1px solid var(--line)}
-.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
 .section-head h2{font-size:clamp(40px,6vw,64px);margin-top:12px}
 .section-head a{font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--mute)}
 .section-head a:hover{color:var(--bone)}
+.page-head{padding:96px 0 48px}
+.page-head h1{font-size:clamp(56px,9vw,120px);margin-top:16px}
+.page-head p.lede{max-width:58ch;color:var(--mute);font-size:18px;margin-top:24px}
 
 /* Hero */
 .hero{padding:120px 0 96px;position:relative;overflow:hidden}
@@ -76,78 +79,78 @@ section + section{border-top:1px solid var(--line)}
 .hero h1 em{font-style:normal;color:var(--red)}
 .hero p.lede{max-width:56ch;font-size:18px;color:var(--mute)}
 .hero .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:40px}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:80px;border-top:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:80px;border-top:1px solid var(--line)}
 .facts div{padding:24px 24px 0 0}
 .facts dt{font-family:var(--display);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
 .facts dd{font-family:var(--display);font-size:28px;font-weight:600;text-transform:uppercase;margin-top:4px}
 @media (max-width:640px){.facts{grid-template-columns:1fr}.facts div{padding:20px 0 0}}
 
-/* Services */
-.services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.service{padding:32px 28px 36px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
-.service .num{font-family:var(--display);color:var(--red);font-weight:600;letter-spacing:.1em}
-.service h3{font-size:30px}
-.service p{color:var(--mute);font-size:15px}
-.service .from{font-family:var(--display);font-size:15px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--bone)}
-.service .more{font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;font-weight:600;font-size:14px;text-decoration:none;color:var(--red)}
-.service ul{list-style:none;margin-top:auto;padding-top:12px;font-size:14px;display:grid;gap:6px}
-.service li::before{content:"";display:inline-block;width:10px;height:1px;background:var(--red);vertical-align:middle;margin-right:10px}
-@media (max-width:980px){.services{grid-template-columns:1fr}}
-@media (max-width:560px){.services{grid-template-columns:1fr}}
+/* Category cards */
+.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.cat{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;background:var(--panel);border:1px solid var(--line);text-decoration:none}
+.cat .art,.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.cat:hover img,.cat:hover .art{transform:scale(1.03)}
+.cat .cap{position:absolute;left:0;right:0;bottom:0;padding:28px;background:linear-gradient(transparent,rgba(0,0,0,.88));display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.cat .cap .eyebrow{display:block;margin-bottom:8px}
+.cat h3{font-size:clamp(32px,4vw,48px)}
+.cat .go{font-family:var(--display);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:14px;white-space:nowrap}
+@media (max-width:760px){.cats{grid-template-columns:1fr}}
 
-/* Portfolio */
+/* Gallery */
+.gallery{columns:3 320px;column-gap:12px}
+.gallery button{display:block;width:100%;margin:0 0 12px;padding:0;border:0;background:var(--panel);cursor:zoom-in;break-inside:avoid}
+.gallery img{width:100%;height:auto}
+.empty{border:1px dashed var(--line);padding:56px 24px;text-align:center;color:var(--mute)}
+.empty b{display:block;font-family:var(--display);font-size:24px;letter-spacing:.06em;text-transform:uppercase;color:var(--bone);margin-bottom:8px}
+.empty code{color:var(--bone)}
+.cat-foot{margin-top:48px;padding-top:32px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cat-foot p{color:var(--mute);max-width:52ch}
+.other{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.other a{font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--mute);border:1px solid var(--line);padding:8px 16px}
+.other a:hover{color:var(--bone);border-color:var(--bone)}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;z-index:50;background:rgba(5,5,6,.96);display:grid;grid-template-columns:64px 1fr 64px;align-items:center}
+.lightbox img{max-height:88vh;max-width:100%;margin:auto;object-fit:contain}
+.lightbox button{background:none;border:0;color:var(--bone);font-family:var(--display);font-size:40px;cursor:pointer;height:100%}
+.lightbox button:hover{color:var(--red)}
+.lightbox .close{position:absolute;top:12px;right:16px;height:auto;font-size:18px;letter-spacing:.14em;text-transform:uppercase}
+.lightbox .count{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-family:var(--display);letter-spacing:.2em;color:var(--mute);font-size:14px}
+
+/* Minis band */
+.minis{background:var(--panel);border-top:1px solid var(--line)}
+.minis .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
+.minis h2{font-size:clamp(44px,7vw,84px);margin:12px 0 20px}
+.minis h2 em{font-style:normal;color:var(--red)}
+.minis p{color:var(--mute);max-width:52ch}
+.minis p.eyebrow{color:var(--red)}
+.minis ul{list-style:none;display:grid;gap:14px}
+.minis li{display:flex;gap:14px;align-items:baseline;font-size:16px}
+.minis li::before{content:"";width:14px;height:2px;background:var(--red);flex:none;transform:translateY(-4px)}
+@media (max-width:860px){.minis .wrap{grid-template-columns:1fr}}
+
+/* About */
+.about{display:grid;grid-template-columns:1fr 1.3fr;gap:64px;align-items:start}
+.portrait{aspect-ratio:4/5;background:var(--panel);border:1px solid var(--line);position:relative;overflow:hidden}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.portrait .swap{position:absolute;top:16px;left:16px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.about h2{font-size:clamp(40px,6vw,64px);margin:12px 0 28px}
+.about p{margin-bottom:18px;color:#D9D6D0;max-width:60ch}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.values div{border-top:2px solid var(--red);padding-top:16px}
+.values h3{font-size:24px;margin-bottom:8px}
+.values p{font-size:14px;color:var(--mute)}
+@media (max-width:860px){.about{grid-template-columns:1fr}.values{grid-template-columns:1fr}}
+
+/* Journal */
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
 .filters button{font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase;background:none;border:1px solid var(--line);color:var(--mute);padding:8px 16px;cursor:pointer}
 .filters button[aria-pressed="true"]{border-color:var(--red);color:var(--bone)}
-.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
-.tile{grid-column:span 4;position:relative;aspect-ratio:4/5;background:var(--panel);overflow:hidden;border:1px solid var(--line)}
-.tile.wide{grid-column:span 8;aspect-ratio:auto}
-.tile .shot{position:absolute;inset:0}
-.tile.tall{aspect-ratio:9/16}
-.tile.tall video{object-fit:contain;background:#000}
-.tile.tall figcaption{top:0;bottom:auto;background:linear-gradient(rgba(0,0,0,.85),transparent);pointer-events:none}
-.tile img,.tile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-@media (prefers-reduced-motion:reduce){.tile video{display:none}}
-.tile figcaption{position:absolute;left:0;right:0;bottom:0;padding:20px;background:linear-gradient(transparent,rgba(0,0,0,.85));display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
-.tile figcaption strong{font-family:var(--display);font-size:22px;text-transform:uppercase;letter-spacing:.04em;display:block;line-height:1.1}
-.tile figcaption span{font-size:12px;color:var(--mute);letter-spacing:.08em;text-transform:uppercase}
-.tile .tag{font-family:var(--display);font-size:12px;letter-spacing:.18em;text-transform:uppercase;border:1px solid rgba(255,255,255,.25);padding:4px 8px;white-space:nowrap}
-.tile .swap{position:absolute;top:16px;left:16px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-@media (max-width:860px){.tile,.tile.wide{grid-column:span 6;aspect-ratio:4/5}}
-@media (max-width:560px){.tile,.tile.wide{grid-column:span 12}}
-
-/* Clients */
-.clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
-.client{border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;gap:10px}
-.client h3{font-size:28px}
-.client .what{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-family:var(--display);font-weight:600}
-.client p{color:var(--mute);font-size:15px}
-@media (max-width:860px){.clients{grid-template-columns:1fr}}
-
-/* Testimonials */
-.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
-blockquote{border-left:2px solid var(--red);padding:8px 0 8px 24px;display:flex;flex-direction:column;gap:18px}
-blockquote p{font-size:17px;line-height:1.6}
-blockquote footer{font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--mute)}
-blockquote.pending p{color:var(--mute);font-style:italic}
-@media (max-width:860px){.quotes{grid-template-columns:1fr;gap:32px}}
-
-/* Audit CTA */
-.cta{background:var(--panel);border-top:1px solid var(--line)}
-.cta .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
-.cta h2{font-size:clamp(40px,6vw,72px)}
-.cta ol{list-style:none;counter-reset:s;display:grid;gap:18px}
-.cta li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:12px;color:var(--mute)}
-.cta li::before{content:"0" counter(s);font-family:var(--display);color:var(--red);font-weight:700;font-size:20px;line-height:1.3}
-.cta li b{color:var(--bone);font-weight:600;display:block}
-@media (max-width:860px){.cta .wrap{grid-template-columns:1fr}}
-
-/* Journal */
 .posts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .post-card{border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;gap:14px;text-decoration:none;transition:border-color .2s}
 .post-card:hover{border-color:var(--mute)}
-.post-card .meta{display:flex;gap:12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.post-card .meta .cat{color:var(--red);font-family:var(--display);font-weight:600;font-size:13px}
+.post-card .meta{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.post-card .meta .cat-l{color:var(--red);font-family:var(--display);font-weight:600;font-size:13px}
 .post-card h3{font-size:30px}
 .post-card p{color:var(--mute);font-size:15px}
 .post-card .more{margin-top:auto;font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;font-weight:600;font-size:14px}
@@ -158,22 +161,11 @@ article.post .meta{font-size:13px;letter-spacing:.14em;text-transform:uppercase;
 article.post h2{font-size:34px;margin:44px 0 14px}
 article.post p,article.post li{font-size:17px;margin-bottom:18px;color:#D9D6D0}
 article.post ul,article.post ol{padding-left:22px}
-article.post .back{font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--mute)}
-article.post .back:hover{color:var(--bone)}
+.back{font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--mute)}
+.back:hover{color:var(--bone)}
 .post-end{margin-top:56px;padding-top:32px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
 
-/* About */
-.about{display:grid;grid-template-columns:1fr 1.3fr;gap:64px;align-items:start}
-.portrait{aspect-ratio:4/5;background:var(--panel);border:1px solid var(--line);position:relative;overflow:hidden}
-.about h2{font-size:clamp(40px,6vw,64px);margin:12px 0 28px}
-.about p{margin-bottom:18px;color:#D9D6D0;max-width:60ch}
-.values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-.values div{border-top:2px solid var(--red);padding-top:16px}
-.values h3{font-size:24px;margin-bottom:8px}
-.values p{font-size:14px;color:var(--mute)}
-@media (max-width:860px){.about{grid-template-columns:1fr}.values{grid-template-columns:1fr}}
-
-/* Contact */
+/* Booking */
 .contact{display:grid;grid-template-columns:1fr 1.2fr;gap:64px}
 .contact h1{font-size:clamp(52px,8vw,96px);margin:16px 0 24px}
 .contact dl{display:grid;gap:20px;margin-top:40px}
@@ -192,6 +184,11 @@ form{display:grid;gap:18px}
 .form-note.ok{color:var(--bone)}
 @media (max-width:860px){.contact{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
 
+/* Socials */
+.socials{display:flex;flex-wrap:wrap;gap:10px}
+.socials a{font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:1px solid var(--line);padding:10px 18px}
+.socials a:hover{border-color:var(--red)}
+
 /* Footer */
 footer.site{border-top:1px solid var(--line);padding:56px 0 40px}
 footer.site .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}
@@ -203,104 +200,6 @@ footer.site a{text-decoration:none;color:var(--bone)}
 footer.site a:hover{color:var(--red)}
 .legal{grid-column:1/-1;padding-top:32px;margin-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--mute);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:760px){footer.site .wrap{grid-template-columns:1fr}}
-
-/* Service pages */
-.offers{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.offer{padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
-.offer h3{font-size:26px}
-.offer p{color:var(--mute);font-size:15px}
-@media (max-width:860px){.offers{grid-template-columns:1fr}}
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.tier{border:1px solid var(--line);padding:32px 28px;display:flex;flex-direction:column;gap:18px}
-.tier .lvl{font-family:var(--display);font-weight:600;font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
-.tier h3{font-size:40px}
-.tier .price{font-family:var(--display);font-size:20px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-variant-numeric:tabular-nums}
-.tier .price b{font-size:40px;font-weight:700;letter-spacing:0}
-.tier .price small{display:block;font-size:12px;letter-spacing:.18em;color:var(--mute);font-weight:600}
-.tier dl{display:grid;gap:0;border-top:1px solid var(--line)}
-.tier dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
-.tier dt{color:var(--mute)}
-.tier dd{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
-.tier p{color:var(--mute);font-size:14px}
-.tier .btn{margin-top:auto;justify-content:center}
-@media (max-width:900px){.tiers{grid-template-columns:1fr}}
-.includes{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px 28px;font-size:14px;color:var(--mute)}
-.includes b{color:var(--bone);font-weight:600;margin-right:4px}
-.includes span::before{content:"";display:inline-block;width:10px;height:1px;background:var(--red);vertical-align:middle;margin-right:10px}
-.bundle{margin-top:48px;border:1px solid var(--red);padding:32px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
-.bundle h3{font-size:34px;margin:8px 0 10px}
-.bundle p{color:var(--mute);max-width:60ch}
-.bundle .price{font-family:var(--display);text-align:right;font-variant-numeric:tabular-nums}
-.bundle .price small{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
-.bundle .price b{font-size:48px;line-height:1}
-@media (max-width:760px){.bundle{grid-template-columns:1fr}.bundle .price{text-align:left}}
-.fine{margin-top:20px;font-size:13px;color:var(--mute)}
-.demo{display:grid;grid-template-columns:1.2fr 1fr;gap:64px;align-items:center}
-.demo h2{font-size:clamp(40px,6vw,64px);margin:12px 0 24px}
-.demo p{color:#D9D6D0;margin-bottom:16px;max-width:56ch}
-.phone{position:relative;aspect-ratio:9/16;max-width:320px;width:100%;justify-self:center;border:1px solid var(--line);background:var(--panel);overflow:hidden}
-.phone video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.phone .swap{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-@media (max-width:860px){.demo{grid-template-columns:1fr}}
-.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:st}
-.steps li{counter-increment:st;border-top:2px solid var(--red);padding-top:16px}
-.steps li::before{content:"0" counter(st);font-family:var(--display);color:var(--red);font-weight:700;font-size:18px}
-.steps h3{font-size:24px;margin:6px 0 8px}
-.steps p{font-size:14px;color:var(--mute)}
-@media (max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:560px){.steps{grid-template-columns:1fr}}
-.ig{min-height:200px}
-.ig .ig-empty{display:grid;place-items:center;min-height:160px;text-align:center;color:var(--mute);font-size:14px}
-.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.project{border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;gap:10px}
-.project h3{font-size:26px}
-.project p{color:var(--mute);font-size:14px}
-.project .q{margin-top:auto;font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;font-weight:600;font-size:14px;color:var(--red)}
-@media (max-width:860px){.projects{grid-template-columns:1fr}}
-
-.brand span,nav.main a{white-space:nowrap}
-.page-head p.eyebrow,.demo p.eyebrow{color:var(--red);font-size:14px;margin:0}
-@media (max-width:1240px){.brand span{font-size:19px}nav.main{gap:18px}nav.main a{font-size:15px;letter-spacing:.1em}}
-/* Logos, why, projects */
-.logos{display:flex;flex-wrap:wrap;align-items:center;gap:20px 56px;padding:36px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.logos .lbl{font-family:var(--display);font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);font-weight:600}
-.logos img{height:48px;width:auto;max-width:180px;object-fit:contain;filter:grayscale(1) brightness(1.6);opacity:.85;transition:opacity .2s,filter .2s}
-.logos img:hover{opacity:1;filter:none}
-.logos .word{font-family:var(--display);font-weight:700;font-size:24px;text-transform:uppercase;letter-spacing:.08em;color:var(--bone);opacity:.85}
-.why{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.why div{border-top:2px solid var(--red);padding-top:18px}
-.why .n{font-family:var(--display);color:var(--red);font-weight:700;font-size:18px}
-.why h3{font-size:28px;margin:6px 0 10px}
-.why p{color:var(--mute);font-size:15px}
-@media (max-width:980px){.why{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:560px){.why{grid-template-columns:1fr}}
-.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
-.case{border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;transition:border-color .2s}
-.case:hover{border-color:var(--mute)}
-.case .cover{position:relative;aspect-ratio:16/10;background:var(--panel);overflow:hidden}
-.case .cover img,.case .cover video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.case .body{padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
-.case .tags{display:flex;flex-wrap:wrap;gap:8px}
-.case .tags span,.proj .tags span{font-family:var(--display);font-size:12px;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--line);padding:3px 8px;color:var(--mute)}
-.case h3{font-size:30px}
-.case p{color:var(--mute);font-size:15px}
-.case .more{margin-top:auto;font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;font-weight:600;font-size:14px;color:var(--red)}
-.proj .hero-media{position:relative;aspect-ratio:16/8;background:var(--panel);border:1px solid var(--line);overflow:hidden;margin:40px 0}
-.proj .hero-media img,.proj .hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.proj h1{font-size:clamp(48px,8vw,104px);margin:16px 0 20px}
-.proj .lede{font-size:19px;color:var(--mute);max-width:60ch}
-.proj .facts{margin-top:40px}
-.proj .cols{display:grid;grid-template-columns:240px 1fr;gap:24px 48px;padding:40px 0;border-top:1px solid var(--line)}
-.proj .cols h2{font-size:30px}
-.proj .cols p,.proj .cols li{color:#D9D6D0;font-size:17px;max-width:62ch;margin-bottom:14px}
-.proj .cols ul{padding-left:20px}
-.proj .back{font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;font-weight:600;text-decoration:none;color:var(--mute)}
-@media (max-width:760px){.proj .cols{grid-template-columns:1fr}}
-
-/* Page heads for inner views */
-.page-head{padding:96px 0 48px}
-.page-head h1{font-size:clamp(56px,9vw,120px);margin-top:16px}
-.page-head p{max-width:58ch;color:var(--mute);font-size:18px;margin-top:24px}
 </style>
 </head>
 <body>
@@ -308,19 +207,16 @@ footer.site a:hover{color:var(--red)}
 <header class="site">
   <div class="wrap">
     <a class="brand" href="#home" aria-label="Midnight Fuel Media home">
-      <!-- Your logo: upload it as images/logo.png. The circle below only shows if that file is missing. -->
       <img class="logo" src="images/logo.png" alt="" onerror="this.remove();document.getElementById('logoFallback').style.display='block'">
-      <svg id="logoFallback" style="display:none" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="#EEEBE5" stroke-width="1.5"/><circle cx="20" cy="20" r="13" fill="none" stroke="#E10600" stroke-width="1.5"/><text x="20" y="24.5" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="12" fill="#EEEBE5" letter-spacing=".5">MFM</text></svg>
+      <svg id="logoFallback" style="display:none" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="#EEEBE5" stroke-width="1.5"/><circle cx="20" cy="20" r="13" fill="none" stroke="#E10600" stroke-width="1.5"/><text x="20" y="24.5" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="12" fill="#EEEBE5">MFM</text></svg>
       <span>Midnight Fuel <b>Media</b></span>
     </a>
     <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
     <nav class="main" id="mainNav" aria-label="Main">
-      <a href="#content" data-nav="content">Content</a>
-      <a href="#social" data-nav="social">Social Media</a>
-      <a href="#advertising" data-nav="advertising">Advertising</a>
+      <a href="#portfolio" data-nav="portfolio">Portfolio</a>
       <a href="#about" data-nav="about">About</a>
       <a href="#journal" data-nav="journal">Journal</a>
-      <a href="#contact" class="btn" data-nav="contact">Free Audit</a>
+      <a href="#book" class="btn" data-nav="book">Book a Session</a>
     </nav>
   </div>
 </header>
@@ -330,260 +226,111 @@ footer.site a:hover{color:var(--red)}
 <div class="view" id="view-home">
   <div class="hero">
     <div class="wrap">
-      <p class="eyebrow">Automotive creative studio · Edmonton, Alberta</p>
+      <p class="eyebrow">Photography · Edmonton, Alberta</p>
       <h1>Built in the dark. <em>Made to be seen.</em></h1>
-      <p class="lede">Photography, video, social media and paid ads for shops, builders and brands in Alberta's car scene. We help you show up online as yourself, with content that looks as sharp as your work.</p>
+      <p class="lede">Photography for drivers, car people and anyone ready to step in front of the camera. Drift days, car shows, car and owner sessions, headshots, and glamour and boudoir portraits.</p>
       <div class="actions">
-        <a class="btn" href="#contact">Get your free audit</a>
-        <a class="btn ghost" href="#content">See the work</a>
+        <a class="btn" href="#portfolio">See the work</a>
+        <a class="btn ghost" href="#book">Book a session</a>
       </div>
       <dl class="facts">
         <div><dt>In the scene</dt><dd>Nearly a decade</dd></div>
         <div><dt>Based in</dt><dd>Edmonton, AB</dd></div>
-        <div><dt>Focus</dt><dd>Automotive first</dd></div>
+        <div><dt>Shooting</dt><dd>Cars and people</dd></div>
       </dl>
     </div>
   </div>
-  <div class="wrap"><div class="logos" id="logoStrip"></div></div>
-
-  <section id="services">
-    <div class="wrap">
-      <div class="section-head">
-        <div><p class="eyebrow">Services</p><h2>What we do</h2></div>
-        <a href="#contact">Book a consult →</a>
-      </div>
-      <div class="services">
-        <div class="service">
-          <span class="num">01</span>
-          <h3>Content</h3>
-          <p>Photo, video, reels and design shot at your shop, on your builds, with your people in frame.</p>
-          <span class="from" data-price="content"></span>
-          <ul><li>Short-form video and reels</li><li>Automotive and brand photography</li><li>Logo, branding and graphics</li></ul>
-          <a class="more" href="#content">Explore content →</a>
-        </div>
-        <div class="service">
-          <span class="num">02</span>
-          <h3>Social Media</h3>
-          <p>Planning, posting and community care so your page stays active while you stay in the bay.</p>
-          <span class="from" data-price="social"></span>
-          <ul><li>Minimum, Growth and Premium levels</li><li>Stories and community management</li><li>Weekly check-ins and monthly report</li></ul>
-          <a class="more" href="#social">Explore social media →</a>
-        </div>
-        <div class="service">
-          <span class="num">03</span>
-          <h3>Advertising</h3>
-          <p>Meta and Google ad campaigns built and managed to bring real customers through the door.</p>
-          <span class="from" data-price="ads"></span>
-          <ul><li>Campaign setup and ad creative</li><li>Ongoing optimization</li><li>Monthly performance report</li></ul>
-          <a class="more" href="#advertising">Explore advertising →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Selected work: hidden for now. Remove "hidden" to show it again. -->
-  <section hidden>
-    <div class="wrap">
-      <div class="section-head">
-        <div><p class="eyebrow">Portfolio</p><h2>Selected work</h2></div>
-        <a href="#content">More work →</a>
-      </div>
-      <div class="grid" id="homeGrid"></div>
-    </div>
-  </section>
 
   <section>
     <div class="wrap">
-      <div class="section-head">
-        <div><p class="eyebrow">Projects</p><h2>Inside the work</h2></div>
-      </div>
-      <div class="cases" id="homeCases"></div>
+      <div class="section-head"><div><p class="eyebrow">Portfolio</p><h2>The work</h2></div><a href="#portfolio">All galleries →</a></div>
+      <div class="cats" data-cats></div>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <div class="section-head">
-        <div><p class="eyebrow">Why MFM</p><h2>Why shops work with us</h2></div>
-      </div>
-      <div class="why">
-        <div><span class="n">01</span><h3>Automotive first</h3><p>Cars and the shops that work on them are the focus, not a side niche. We already know the language, the work and the customers.</p></div>
-        <div><span class="n">02</span><h3>In the scene</h3><p>Nearly a decade at Edmonton meets, drift events and shops. We show up with the community, not just for the shoot.</p></div>
-        <div><span class="n">03</span><h3>Numbers you can read</h3><p>A background in business and data analytics means every month ends with a clear report on what worked and what changes next.</p></div>
-        <div><span class="n">04</span><h3>One point of contact</h3><p>Shlee manages every account personally. The creatives on your project are the people you meet at planning and on shoot day, never a hidden back office.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="testimonials" hidden>
-    <div class="wrap">
-      <div class="section-head">
-        <div><p class="eyebrow">Testimonials</p><h2>In their words</h2></div>
-      </div>
-      <div class="quotes" id="quoteList"></div>
-    </div>
-  </section>
-
-  <section class="cta">
+  <section class="minis" id="minisBand" hidden>
     <div class="wrap">
       <div>
-        <p class="eyebrow">Free online presence audit</p>
-        <h2 style="margin:12px 0 20px">See where you stand online. No charge.</h2>
-        <p class="mute" style="max-width:52ch;margin-bottom:32px">A quick, honest look at how your business shows up today, with the three changes that would make the biggest difference. Yours to keep whether we work together or not.</p>
-        <a class="btn" href="#contact">Request your audit</a>
+        <p class="eyebrow" id="minisEyebrow"></p>
+        <h2 id="minisTitle"></h2>
+        <p id="minisText"></p>
+        <div style="margin-top:32px"><a class="btn" href="#book" data-session="Valentine's mini session" id="minisCta"></a></div>
       </div>
-      <ol>
-        <li><span><b>Google Business Profile</b>Photos, reviews, hours and how you show up in local search.</span></li>
-        <li><span><b>Instagram and Facebook</b>Posting rhythm, content mix and whether your page shows the people behind the work.</span></li>
-        <li><span><b>Website and ads</b>Load time, calls to action, and where ad spend is or isn't paying off.</span></li>
-      </ol>
+      <ul id="minisList"></ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap about">
+      <div class="portrait">
+        <span class="swap">Your portrait here</span>
+        <img src="images/shlee.jpg" alt="Shlee Reilly, photographer and owner of Midnight Fuel Media" onerror="this.remove()" onload="this.previousElementSibling.remove()">
+      </div>
+      <div>
+        <p class="eyebrow">Behind the camera</p>
+        <h2>Hi, I'm Shlee.</h2>
+        <p>I've spent nearly a decade in Edmonton's car scene, at meets, at drift events and in shops. Now I'm photographing the people who make it what it is, and anyone else ready to be seen.</p>
+        <div style="margin-top:28px"><a class="btn ghost" href="#about">More about me</a></div>
+      </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <div class="section-head">
-        <div><p class="eyebrow">Journal</p><h2>Latest from the shop floor</h2></div>
-        <a href="#journal">All posts →</a>
-      </div>
+      <div class="section-head"><div><p class="eyebrow">Instagram</p><h2>Latest shots</h2></div><a data-ig-link href="#">Follow along →</a></div>
+      <!-- INSTAGRAM FEED (Behold) -->
+      <div data-behold-id="EUipcdXEs8qUHN7fKCFR"></div>
+      <script>
+        (function() {
+          if(window.__bhldScript)return;window.__bhldScript=true;
+          const d=document,s=d.createElement("script");s.type="module";
+          s.src="https://w.behold.so/widget.js";setTimeout(()=>{d.head.append(s);},0);
+        })();
+      </script>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">Journal</p><h2>From the journal</h2></div><a href="#journal">All posts →</a></div>
       <div class="posts" id="homePosts"></div>
     </div>
   </section>
 </div>
 
-<!-- ============ CONTENT ============ -->
-<div class="view" id="view-content">
+<!-- ============ PORTFOLIO INDEX ============ -->
+<div class="view" id="view-portfolio">
   <div class="page-head"><div class="wrap">
-    <p class="eyebrow">Content</p>
-    <h1>Content that shows the work</h1>
-    <p>Your work is already worth looking at. We capture it, edit it and hand it back ready to post, in a look that stays consistent from one shoot to the next.</p>
+    <p class="eyebrow">Portfolio</p>
+    <h1>The work</h1>
+    <p class="lede">Pick a gallery. Every session is shot and edited the same way: high contrast, deep blacks and colour that stays true.</p>
   </div></div>
   <section style="padding-top:0;border-top:0">
-    <div class="wrap">
-      <div class="offers">
-        <div class="offer"><h3>Short-form video</h3><p>Reels and TikToks built around installs, reveals and the people doing the work.</p></div>
-        <div class="offer"><h3>Photography</h3><p>Rolling shots, static builds, events and brand portraits. High contrast, deep blacks, true reds.</p></div>
-        <div class="offer"><h3>Behind the scenes</h3><p>Process clips and day-in-the-shop content that lets customers meet you before they call.</p></div>
-        <div class="offer"><h3>Logo and branding</h3><p>Logo suites, brand guides and launch-ready assets for new shops and rebrands.</p></div>
-        <div class="offer"><h3>Graphics and ad creative</h3><p>Carousels, promo graphics and ad creative designed in your brand colours.</p></div>
-        <div class="offer"><h3>Marketing strategy</h3><p>A brand and competitor audit, content pillars and a 90-day roadmap to follow.</p></div>
-      </div>
-    </div>
-  </section>
-  <section>
-    <div class="wrap">
-      <div class="section-head"><div><p class="eyebrow">Projects</p><h2>Content in action</h2></div></div>
-      <div class="cases" data-cases="Content"></div>
-    </div>
-  </section>
-  <section>
-    <div class="wrap">
-      <div class="section-head"><div><p class="eyebrow">Monthly content</p><h2>Content creation</h2></div></div>
-      <div class="tiers" id="tiersContent"></div>
-      <div class="includes"><span><b>Every level:</b>photo and video</span><span>social-ready edited delivery</span><span>monthly planning and strategy</span></div>
-      <p class="fine" data-terms></p>
-    </div>
-  </section>
-  <section>
-    <div class="wrap">
-      <div class="section-head"><div><p class="eyebrow">One-time projects</p><h2>Foundations</h2></div></div>
-      <div class="projects">
-        <div class="project"><h3>Marketing Strategy</h3><p>Brand and market audit, competitor scan, positioning, voice, content pillars and a 90-day content and channel roadmap.</p><span class="q">Custom quote</span></div>
-        <div class="project"><h3>Branding and Identity</h3><p>Logo suite with primary and secondary marks, a brand guide for colour, type and usage, and a launch-ready asset package.</p><span class="q">Custom quote</span></div>
-        <div class="project"><h3>Single sessions</h3><p>One-off photo shoots, event coverage and individual projects outside a monthly retainer.</p><span class="q">Quoted on request</span></div>
-      </div>
-    </div>
-  </section>
-  <section>
-    <div class="wrap">
-      <div class="section-head"><div><p class="eyebrow">Instagram</p><h2>Recent work</h2></div><a href="https://www.instagram.com/midnightfuel.shlee" rel="noopener">Follow on Instagram →</a></div>
-      <!-- INSTAGRAM FEED: paste the embed code from Behold or LightWidget inside the div below, replacing the placeholder paragraph. -->
-      <div class="ig" id="instagramFeed">
-        <div data-behold-id="EUipcdXEs8qUHN7fKCFR"></div>
-        <script>
-          (function() {
-            if(window.__bhldScript)return;window.__bhldScript=true;
-            const d=document,s=d.createElement("script");s.type="module";
-            s.src="https://w.behold.so/widget.js";setTimeout(()=>{d.head.append(s);},0);
-          })();
-        </script>
-      </div>
-    </div>
+    <div class="wrap"><div class="cats" data-cats></div></div>
   </section>
 </div>
 
-<!-- ============ SOCIAL MEDIA ============ -->
-<div class="view" id="view-social">
+<!-- ============ SINGLE GALLERY ============ -->
+<div class="view" id="view-gallery">
   <div class="page-head"><div class="wrap">
-    <p class="eyebrow">Social Media</p>
-    <h1>Stay active without leaving the bay</h1>
-    <p>We plan, post and look after your community, so your page keeps working while you keep working.</p>
-  </div></div>
-  <section style="padding-top:0;border-top:0">
-    <div class="wrap demo">
-      <div>
-        <p class="eyebrow">What management looks like</p>
-        <h2>A month with MFM</h2>
-        <p>It starts with a strategy session to set your goals, content pillars and posting plan. From there we build a calendar, write captions, schedule posts, run your stories and reply to comments and messages.</p>
-        <p>You get a quick check-in every week and a plain-language report every month showing what's working and what we're changing next.</p>
-      </div>
-      <!-- DEMO VIDEO: upload a vertical clip as videos/social-demo.mp4 -->
-      <div class="phone">
-        <span class="swap">Demo video<br>videos/social-demo.mp4</span>
-        <video src="videos/social-demo.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Walkthrough of social media management" onerror="this.remove()" onloadeddata="this.previousElementSibling.remove()"></video>
-      </div>
-    </div>
-  </section>
-  <section>
-    <div class="wrap">
-      <div class="section-head"><div><p class="eyebrow">Clients</p><h2>Who we work with</h2></div></div>
-      <div class="clients" id="clientList2"></div>
-      <div class="cases" data-cases="Social Media" style="margin-top:16px"></div>
-    </div>
-  </section>
-  <section>
-    <div class="wrap">
-      <div class="section-head"><div><p class="eyebrow">Management levels</p><h2>Pick your level</h2></div></div>
-      <div class="tiers" id="tiersSocial"></div>
-      <div class="includes"><span><b>Every level:</b>1 to 2 platforms</span><span>strategy session</span><span>weekly check-ins</span><span>monthly report</span><span>ask about Community Spotlights</span></div>
-      <div class="bundle" data-bundle></div>
-      <p class="fine" data-terms></p>
-    </div>
-  </section>
-</div>
-
-<!-- ============ ADVERTISING ============ -->
-<div class="view" id="view-advertising">
-  <div class="page-head"><div class="wrap">
-    <p class="eyebrow">Advertising</p>
-    <h1>Ads that bring people through the door</h1>
-    <p>Paid campaigns on Meta and Google, set up and managed by someone who knows your customers and checks the numbers every week.</p>
+    <a class="back" href="#portfolio">← All galleries</a>
+    <p class="eyebrow" style="margin-top:32px" id="galEyebrow"></p>
+    <h1 id="galTitle"></h1>
+    <p class="lede" id="galIntro"></p>
   </div></div>
   <section style="padding-top:0;border-top:0">
     <div class="wrap">
-      <div class="section-head"><div><p class="eyebrow">How we do it</p><h2>The process</h2></div></div>
-      <ol class="steps">
-        <li><h3>Audit</h3><p>We review your current ads, audience and Google Business Profile, and agree on what success looks like.</p></li>
-        <li><h3>Set up</h3><p>Campaigns, audiences, tracking and budgets built properly from the start.</p></li>
-        <li><h3>Create</h3><p>Ad creative made from your real work, not stock photos.</p></li>
-        <li><h3>Optimize</h3><p>We monitor results and adjust targeting, creative and budget as the data comes in.</p></li>
-        <li><h3>Report</h3><p>A monthly report in plain language: what you spent, what it brought in, and what's next.</p></li>
-      </ol>
-    </div>
-  </section>
-  <section>
-    <div class="wrap">
-      <div class="section-head"><div><p class="eyebrow">Projects</p><h2>Ads in action</h2></div></div>
-      <div class="cases" data-cases="Advertising"></div>
-    </div>
-  </section>
-  <section>
-    <div class="wrap">
-      <div class="section-head"><div><p class="eyebrow">Ads management levels</p><h2>Pick your level</h2></div></div>
-      <div class="tiers" id="tiersAds"></div>
-      <div class="includes"><span><b>Every level:</b>campaign setup and creative</span><span>optimization and monitoring</span><span>monthly reporting</span></div>
-      <div class="bundle" data-bundle></div>
-      <p class="fine">Ad spend is billed separately and paid directly by you to the platform. <span data-terms></span></p>
+      <div id="eventBox" hidden style="border:1px solid var(--line);padding:24px 28px;margin-bottom:32px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between">
+        <div><p class="eyebrow">Drove or spectated?</p><p style="margin-top:6px;color:var(--mute)">Find and buy your photos from the full event galleries.</p></div>
+        <div id="eventLinks" style="display:flex;flex-wrap:wrap;gap:10px"></div>
+      </div>
+      <div class="gallery" id="galGrid"></div>
+      <div class="empty" id="galEmpty" hidden></div>
+      <div class="cat-foot">
+        <p id="galCta"></p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn ghost" id="galFull" href="#" target="_blank" rel="noopener" hidden>View the full gallery</a><a class="btn" href="#book" id="galBook">Book this session</a></div>
+      </div>
+      <div class="other" id="galOther"></div>
     </div>
   </section>
 </div>
@@ -593,30 +340,23 @@ footer.site a:hover{color:var(--red)}
   <section style="border-top:0">
     <div class="wrap about">
       <div class="portrait">
-        <!-- Your portrait: upload it as images/shlee.jpg. The placeholder text only shows if that file is missing. -->
-        <span class="swap" style="position:absolute;top:16px;left:16px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)">Your portrait here</span>
-        <img src="images/shlee.jpg" alt="Shlee Reilly, founder of Midnight Fuel Media" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.remove()" onload="this.previousElementSibling.remove()">
+        <span class="swap">Your portrait here</span>
+        <img src="images/shlee.jpg" alt="Shlee Reilly, photographer and owner of Midnight Fuel Media" onerror="this.remove()" onload="this.previousElementSibling.remove()">
       </div>
       <div>
         <p class="eyebrow">About the owner</p>
         <h2>Hi, I'm Shlee.</h2>
-        <p>I've spent nearly a decade in Edmonton's automotive community: at meets, at drift events, in shops and in the passenger seat. Midnight Fuel Media came out of that. I kept seeing incredible work from local shops and builders that nobody online ever got to see.</p>
-        <p>My background is in business: a Bachelor of Commerce in International Business, years in credit analysis and eCommerce, and a Google Data Analytics certificate. So alongside the camera, I care about the numbers. Every client gets a monthly report showing what's working and what we'll change.</p>
-        <p>The goal is simple. Help you go from invisible online to knowing how to show up as yourself, with your face, your process and your story, so customers already trust you before they call.</p>
+        <p>I've spent nearly a decade in Edmonton's automotive community: at meets, at drift events, in shops and in the passenger seat. Midnight Fuel Media started there, and cars are still at the heart of it.</p>
+        <p>These days I photograph the people as much as the machines. Drivers on track, owners with the builds they've poured themselves into, professionals who need a headshot that actually looks like them, and anyone who wants to feel confident in front of the camera.</p>
+        <p>Every session gets the same treatment: real direction so you're never left wondering what to do with your hands, and an edit that's punchy, clean and true to colour.</p>
         <div class="values">
-          <div><h3>Show up</h3><p>Your people and your process are the content. We put them in front of the camera.</p></div>
-          <div><h3>Shoot it right</h3><p>High contrast, deep blacks, true reds. Consistent from the first frame to the last.</p></div>
-          <div><h3>Prove it</h3><p>Clear reporting every month, in plain language, tied to real business results.</p></div>
+          <div><h3>Come as you are</h3><p>No prerequisites. If you want to be photographed, that's reason enough.</p></div>
+          <div><h3>Shot right</h3><p>High contrast, deep blacks, true reds. Consistent from the first frame to the last.</p></div>
+          <div><h3>Made to keep</h3><p>Photos you'll want on your wall, not just buried in your camera roll.</p></div>
         </div>
-        <div style="margin-top:40px"><a class="btn" href="#contact">Work with me</a></div>
+        <div style="margin-top:40px;display:flex;gap:14px;flex-wrap:wrap"><a class="btn" href="#book">Book a session</a></div>
+        <div class="socials" data-socials style="margin-top:28px"></div>
       </div>
-    </div>
-  </section>
-  <!-- TEAM: hidden until the TEAM list in the script has at least one person -->
-  <section id="team" hidden>
-    <div class="wrap">
-      <div class="section-head"><div><p class="eyebrow">The team</p><h2>Who you'll work with</h2></div></div>
-      <div class="clients" id="teamList"></div>
     </div>
   </section>
 </div>
@@ -625,8 +365,8 @@ footer.site a:hover{color:var(--red)}
 <div class="view" id="view-journal">
   <div class="page-head"><div class="wrap">
     <p class="eyebrow">Journal</p>
-    <h1>Shop talk</h1>
-    <p>Automotive news from around Alberta, plus marketing tips and tricks for shops, builders and creatives in the community.</p>
+    <h1>The journal</h1>
+    <p class="lede">Session guides, behind-the-scenes stories and notes from the Alberta car scene.</p>
   </div></div>
   <section style="padding-top:0;border-top:0">
     <div class="wrap">
@@ -636,55 +376,39 @@ footer.site a:hover{color:var(--red)}
   </section>
 </div>
 
-<!-- ============ SINGLE PROJECT ============ -->
-<div class="view" id="view-project">
-  <section style="border-top:0"><div class="wrap"><article class="proj" id="projectBody"></article></div></section>
-</div>
-
 <!-- ============ SINGLE POST ============ -->
 <div class="view" id="view-post">
   <section style="border-top:0"><div class="wrap"><article class="post" id="postBody"></article></div></section>
 </div>
 
-<!-- ============ CONTACT ============ -->
-<div class="view" id="view-contact">
+<!-- ============ BOOK ============ -->
+<div class="view" id="view-book">
   <section style="border-top:0">
     <div class="wrap contact">
       <div>
-        <p class="eyebrow">Contact</p>
+        <p class="eyebrow">Book a session</p>
         <h1>Let's get you seen.</h1>
-        <p class="mute" style="max-width:46ch">Tell me a little about your business and I'll send back a free online presence audit, or we can jump straight into planning a shoot.</p>
+        <p class="mute" style="max-width:46ch">Tell me what kind of session you're after and when works for you. I'll get back to you within two business days with availability and pricing.</p>
         <dl>
           <div><dt>Email</dt><dd><a href="mailto:hello@midnightfuelmedia.com">hello@midnightfuelmedia.com</a></dd></div>
-          <div><dt>Based in</dt><dd>Edmonton, Alberta. Serving Edmonton, Red Deer and Calgary.</dd></div>
-          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/midnightfuel.shlee" rel="noopener">@midnightfuel.shlee</a></dd></div>
+          <div><dt>Based in</dt><dd>Edmonton, Alberta</dd></div>
+          <div id="minisLinkRow" hidden><dt>Valentine's Minis</dt><dd><a class="btn" id="minisLink" href="#" rel="noopener" style="margin-top:8px">Book your mini</a></dd></div>
+          <div id="galleryLinkRow" hidden><dt>Already shot with me?</dt><dd><a id="galleryLink" href="#" rel="noopener">View your client gallery</a></dd></div>
         </dl>
+        <div class="socials" data-socials style="margin-top:32px"></div>
       </div>
       <!-- To go live: replace YOUR_FORM_ID with your Formspree form ID -->
       <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
         <div class="row2">
           <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name"></div>
-          <div class="field"><label for="f-business">Business</label><input id="f-business" name="business" autocomplete="organization"></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
         </div>
         <div class="row2">
-          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
-          <div class="field"><label for="f-ig">Instagram or website</label><input id="f-ig" name="links"></div>
+          <div class="field"><label for="f-session">Session type</label><select id="f-session" name="session"></select></div>
+          <div class="field"><label for="f-dates">Preferred dates</label><input id="f-dates" name="dates" placeholder="e.g. weekends in February"></div>
         </div>
-        <div class="field">
-          <label for="f-service">I'm interested in</label>
-          <select id="f-service" name="service">
-            <option>Free online presence audit</option>
-            <option>Content creation</option>
-            <option>Social media management</option>
-            <option>Ads management</option>
-            <option>Total social + ads</option>
-            <option>Branding or marketing strategy</option>
-            <option>Photography session</option>
-            <option>Not sure yet</option>
-          </select>
-        </div>
-        <div class="field"><label for="f-msg">Tell me about your business</label><textarea id="f-msg" name="message"></textarea></div>
-        <label class="check" for="f-news"><input id="f-news" name="newsletter" type="checkbox"> Send me the occasional email with marketing tips and Alberta car scene news.</label>
+        <div class="field"><label for="f-msg">Tell me about your session</label><textarea id="f-msg" name="message" placeholder="Your car, your vision, the vibe you're going for"></textarea></div>
+        <label class="check" for="f-news"><input id="f-news" name="newsletter" type="checkbox"> Let me know when mini sessions open up.</label>
         <div><button class="btn" type="submit">Send it</button></div>
         <p class="form-note" id="formNote" role="status"></p>
       </form>
@@ -697,210 +421,156 @@ footer.site a:hover{color:var(--red)}
   <div class="wrap">
     <div>
       <p class="tag">Built in the dark.<br><em>Made to be seen.</em></p>
-      <p class="mute" style="font-size:14px;margin-top:16px;max-width:40ch">Midnight Fuel Media is an automotive creative studio in Edmonton, Alberta.</p>
+      <p class="mute" style="font-size:14px;margin-top:16px;max-width:40ch">Midnight Fuel Media is Shlee Reilly's photography studio in Edmonton, Alberta.</p>
     </div>
     <div>
-      <h4>Explore</h4>
-      <ul><li><a href="#content">Content</a></li><li><a href="#social">Social Media</a></li><li><a href="#advertising">Advertising</a></li><li><a href="#about">About</a></li><li><a href="#journal">Journal</a></li><li><a href="#contact">Free audit</a></li></ul>
+      <h4>Galleries</h4>
+      <ul id="footCats"></ul>
     </div>
     <div>
-      <h4>Get in touch</h4>
-      <ul><li><a href="mailto:hello@midnightfuelmedia.com">hello@midnightfuelmedia.com</a></li><li><a href="https://www.instagram.com/midnightfuel.shlee" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/" rel="noopener">Facebook</a></li></ul>
+      <h4>Find me</h4>
+      <ul id="footSocials"><li><a href="mailto:hello@midnightfuelmedia.com">hello@midnightfuelmedia.com</a></li></ul>
     </div>
-    <div class="legal"><span>© <span id="yr">2026</span> Midnight Fuel Media. Edmonton, Alberta.</span><span>Photography and content by Midnight Fuel Media.</span></div>
+    <div class="legal"><span>© <span id="yr">2026</span> Midnight Fuel Media. Edmonton, Alberta.</span><span>All photos by Midnight Fuel Media.</span></div>
   </div>
 </footer>
 
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button type="button" id="lbPrev" aria-label="Previous photo">‹</button>
+  <img id="lbImg" alt="">
+  <button type="button" id="lbNext" aria-label="Next photo">›</button>
+  <button type="button" class="close" id="lbClose">Close ✕</button>
+  <span class="count" id="lbCount"></span>
+</div>
+
 <script>
-/* ================= EDIT YOUR CONTENT HERE =================
-   Portfolio: set img to a file path (e.g. "images/gtr-rolling.jpg") to replace the placeholder art.
-   For a video tile, add video:"videos/clip.mp4" (muted, loops). Keep img too as the still frame
-   shown while it loads and for visitors who turn off motion.
-   Clients, testimonials and posts are plain lists below. */
+/* ================= EDIT YOUR CONTENT HERE ================= */
 
-const PORTFOLIO = [
-  {title:"Rolling shots", client:"Private build", cat:"Automotive", img:"images/PorscheGT3_roller.jpg", wide:true},
-  {title:"Pink Jeep wrap", client:"Precision Vehicle Wraps", cat:"Content", img:"images/precision-jeep-pink-wrap.jpg", video:"videos/precision-jeep-pink-wrap.mp4"},
-  {title:"Fleet truck", client:"Precision Vehicle Wraps", cat:"Content", img:"images/precision-fleet-truck.jpg", video:"videos/precision-fleet-truck.mp4"},
-  {title:"PPF install", client:"Priminal Auto Styling", cat:"Content", img:"images/Priminal_PPF_Install.jpg"},
-  {title:"Raptor stealth", client:"Priminal Auto Styling", cat:"Content", img:"images/priminal-raptor-stealth.jpg", video:"videos/priminal-raptor-stealth.mp4"},
-  {title:"Expedition PPF + ceramic", client:"Priminal Auto Styling", cat:"Content", img:"images/priminal-expedition-ppf-ceramic.jpg", video:"videos/priminal-expedition-ppf-ceramic.mp4"},
-  {title:"Porsche ceramic", client:"Priminal Auto Styling", cat:"Content", img:"images/priminal-porsche-ceramic.jpg", video:"videos/priminal-porsche-ceramic.mp4"},
-  {title:"Drift day", client:"Event coverage", cat:"Events", img:"", wide:true},
-  {title:"Night meet", client:"Edmonton car scene", cat:"Events", img:""},
-  {title:"Owner portrait", client:"Brand session", cat:"Portraits", img:""},
-  {title:"Detail study", client:"Private build", cat:"Automotive", img:""},
-  {title:"Ad creative", client:"Precision Vehicle Wraps", cat:"Ads", img:""}
+/* SOCIALS: paste the full link for each one you use. Any left empty ("") stays hidden. */
+const SOCIALS = [
+  {name:"Instagram", url:"https://www.instagram.com/midnightfuel.shlee"},
+  {name:"Facebook",  url:"https://www.facebook.com/midnightfuelmedia"},
+  {name:"TikTok",    url:"https://www.tiktok.com/@midnightfuel.shlee"},
+  {name:"YouTube",   url:"https://www.youtube.com/@midnightfuelofficial"},
+  {name:"LinkedIn",  url:"https://www.linkedin.com/company/midnight-fuel-media"}
 ];
 
-/* PRICING: edit names, prices and details here. Leave price:"" to show "Custom quote". */
-const PRICING = {
-  content:{from:"$749", label:"/mo"},
-  social:{from:"$649", label:"/mo"},
-  ads:{from:"$500", label:"/mo"},
-  bundle:{from:"$999", save:"Save $150 vs. separately"},
-  terms:"Monthly retainers have a 3-month minimum. Every package is a starting point, scoped to your shop. Rates in CAD, GST not included."
-};
-const TIERS = {
-  content:[
-    {name:"Minimum", price:"$749", blurb:"Steady content for shops getting started.", rows:[["Content sessions / month","2"],["Session length","1 hr each"],["Planning and shot list","1 hr"]]},
-    {name:"Growth", price:"", blurb:"Enough content to post consistently every week.", rows:[["Content sessions / month","4"],["Session length","1 hr each"],["Planning and shot list","2 hr"]]},
-    {name:"Premium", price:"", blurb:"A full content library for busy, high-volume shops.", rows:[["Content sessions / month","6"],["Session length","1 hr each"],["Planning and shot list","3 hr"]]}
-  ],
-  social:[
-    {name:"Minimum", price:"$649", blurb:"A consistent, active page with the essentials covered.", rows:[["Posts / month","10"],["Stories / week","2"],["Community engagement","Light"]]},
-    {name:"Growth", price:"", blurb:"More posts, more stories and more time with your community.", rows:[["Posts / month","14"],["Stories / week","4"],["Community engagement","Active"]]},
-    {name:"Premium", price:"", blurb:"Full presence: daily stories and hands-on community care.", rows:[["Posts / month","16"],["Stories / week","6"],["Community engagement","Full"]]}
-  ],
-  ads:[
-    {name:"Minimum", price:"$500", blurb:"One focused campaign on one platform.", rows:[["Platforms","1"],["Campaigns / month","1"],["Typical platform","Meta (Facebook + Instagram)"]]},
-    {name:"Growth", price:"", blurb:"Reach customers across two platforms.", rows:[["Platforms","2"],["Campaigns / month","2"],["Typical platforms","Meta + Google"]]},
-    {name:"Premium", price:"", blurb:"Multi-platform campaigns for shops ready to scale.", rows:[["Platforms","Multi-platform"],["Campaigns / month","3"],["Typical platforms","Meta, Google + more"]]}
-  ]
-};
+/* CLIENT GALLERIES: your Pixieset link, so past clients can find their photos. Leave "" to hide. */
+const CLIENT_GALLERY_URL = "https://midnightfuelmedia.pixieset.com/";
 
-/* CLIENT LOGOS: upload white or light logos (PNG, transparent) to images/logos/.
-   If a file is missing, the client's name shows as text instead. */
-const LOGOS = [
-  {name:"Priminal Auto Styling", img:"images/logos/priminal.png"},
-  {name:"Precision Vehicle Wraps", img:"images/logos/precision.png"}
+/* EVENT GALLERIES: Pixieset links where drivers can find and buy their photos.
+   Shown as buttons on the Events & Motorsports page. Add one line per gallery; empty urls stay hidden. */
+const EVENT_GALLERIES = [
+  {name:"Stratobash 6 \u00b7 Day 1", url:"https://midnightfuelmedia.pixieset.com/stratobash6day1/"},
+  {name:"Stratobash 6 \u00b7 Day 2 in the pits", url:"https://midnightfuelmedia.pixieset.com/stratobash6inthepitsday2/"}
 ];
 
-/* PROJECTS: each one gets its own page at #project-<slug>.
-   cover: an image or video path for the top of the page. gallery: extra media, same format as PORTFOLIO.
-   services: which service pages it appears on ("Content", "Social Media", "Advertising"). */
-const PROJECTS = [
+/* PORTFOLIO GALLERIES
+   To add photos, upload them to images/portfolio/<folder>/ named 1.jpg, 2.jpg, 3.jpg and so on.
+   They show in number order, and 1.jpg is also the cover photo for that gallery.
+   No code changes needed. Up to 40 photos per gallery. */
+const GALLERIES = [
   {
-    slug:"priminal-auto-styling", client:"Priminal Auto Styling",
-    title:"Monthly reels for a busy shop",
-    summary:"Turning everyday installs into a steady stream of short-form content.",
-    services:["Content","Social Media"], since:"2026", role:"Short-form content retainer",
-    cover:{img:"images/priminal-porsche-ceramic.jpg", video:"videos/priminal-porsche-ceramic.mp4"},
-    challenge:"Priminal does high-quality styling and PPF work every day, but the shop floor is busy and filming is the first thing to get skipped. Most of that work was never making it online.",
-    approach:[
-      "Regular content sessions at the shop, filmed around real jobs instead of staged shoots",
-      "Short-form reels built around installs, reveals and the people doing the work",
-      "A monthly plan so posting stays consistent through busy weeks"
-    ],
-    gallery:[
-      {title:"PPF install", client:"Priminal Auto Styling", cat:"Content", img:"images/Priminal_PPF_Install.jpg"},
-      {title:"Raptor stealth", client:"Priminal Auto Styling", cat:"Content", img:"images/priminal-raptor-stealth.jpg", video:"videos/priminal-raptor-stealth.mp4"},
-      {title:"Expedition full PPF + ceramic", client:"Priminal Auto Styling", cat:"Content", img:"images/priminal-expedition-ppf-ceramic.jpg", video:"videos/priminal-expedition-ppf-ceramic.mp4"},
-      {title:"Porsche ceramic coating", client:"Priminal Auto Styling", cat:"Content", img:"images/priminal-porsche-ceramic.jpg", video:"videos/priminal-porsche-ceramic.mp4"},
-      {title:"Lantern Lifts shop update", client:"Priminal Auto Styling", cat:"Content", img:"images/priminal-lantern-lifts-update.jpg", video:"videos/priminal-lantern-lifts-update.mp4", sound:true}
-    ],
-    status:"Early signs are good: engagement on posts is up and the following is growing across platforms. Full numbers will be shared once the first quarter wraps up."
+    slug:"drift", folder:"drift",
+    title:"Events & Motorsports", eyebrow:"On track and in the pits",
+    intro:"Drift days, car shows and meets across Alberta: smoke, angle, speed and the people who make the scene, edited punchy and true to colour.",
+    cta:"Driving or showing at an upcoming event? Pre-book a shoot so I know to find you.",
+    pixieset:"https://midnightfuelmedia.pixieset.com/folder/VTihHbqwmGqG/"
   },
   {
-    slug:"precision-vehicle-wraps", client:"Precision Vehicle Wraps",
-    title:"Social and ads strategy for a long-running wrap shop",
-    summary:"Bringing a strong local reputation to every platform, with organic and paid working together.",
-    services:["Social Media","Advertising"], since:"2026", role:"Social media, content and ads strategy",
-    cover:null, /* horizontal video for the top of the project page goes here, e.g. {video:"videos/precision-horizontal.mp4"} */
-    thumb:{img:"images/precision-jeep-pink-wrap.jpg"},
-    challenge:"Precision has decades of experience and thousands of wrapped vehicles behind it, but its online presence didn't fully reflect that. The goal is to grow organic reach and get more out of every advertising dollar.",
-    approach:[
-      "A full audit of social pages, Google Business Profile and ad performance",
-      "Consistent posting built around real wrap and PPF work from the shop",
-      "Owner-led educational videos, like the Fleet Wraps 101 series, edited into short-form clips",
-      "Google Business Profile improvements to support local search",
-      "An ongoing review of ad campaigns to focus spend where it performs best"
-    ],
-    gallery:[
-      {title:"Pink Jeep wrap", client:"Precision Vehicle Wraps", cat:"Content", img:"images/precision-jeep-pink-wrap.jpg", video:"videos/precision-jeep-pink-wrap.mp4"},
-      {title:"Fleet truck", client:"Precision Vehicle Wraps", cat:"Content", img:"images/precision-fleet-truck.jpg", video:"videos/precision-fleet-truck.mp4"},
-      {title:"Fleet Wraps 101", client:"Precision Vehicle Wraps", cat:"Content", img:"images/precision-fleet-wraps-101.jpg", video:"videos/precision-fleet-wraps-101.mp4", sound:true}
-    ],
-    status:"Work is underway. Post engagement and followers are trending up, and results will be shared here as they come in."
+    slug:"car-and-owner", folder:"car-and-owner",
+    title:"Car + Owner", eyebrow:"You and your build",
+    intro:"You and the car you built, in the same frame. For enthusiasts who want photos that show the person behind the build.",
+    cta:"Bring the car, bring the attitude. I'll handle the location and the light.",
+    pixieset:"https://midnightfuelmedia.pixieset.com/folder/Ld9VyLlgACHI/"
+  },
+  {
+    slug:"headshots", folder:"headshots",
+    title:"Headshots", eyebrow:"Look like you",
+    intro:"Clean, current headshots for your profile, your business or your next role. Quick sessions, real direction and real expressions.",
+    cta:"Need an updated headshot? Most sessions are done in under an hour."
+  },
+  {
+    slug:"glamour-boudoir", folder:"glamour-boudoir",
+    title:"Glamour & Boudoir", eyebrow:"For you",
+    intro:"Confident, intentional portraits made for you. A relaxed session at your pace, with direction the whole way through.",
+    cta:"Curious but not sure where to start? Send me a message and we'll talk it through first."
   }
 ];
+const MAX_PHOTOS = 40;
 
-/* TEAM: add contractors here when they join. The team section on the About page appears automatically.
-   Example: {name:"Name", role:"Video editor", bio:"One or two sentences.", img:"images/team/name.jpg"} */
-const TEAM = [];
+/* MINIS BOOKING LINK: your Google Calendar booking page for the current mini series. Leave "" to send people to the booking form instead. */
+const MINIS_BOOKING_URL = "https://calendar.app.google/oRtSZdhTb7Sofz2Q7";
 
-const CLIENTS = [
-  {name:"Priminal Auto Styling", what:"Short-form content", text:"Monthly reels retainer covering builds, installs and the day-to-day at the shop."},
-  {name:"Precision Vehicle Wraps", what:"Social, content + ads", text:"Social media, content and Google Ads support for one of Edmonton's longest-running vehicle wrap and PPF shops."}
-];
+/* MINI SESSIONS BAND on the home page. Set show:false to hide it after the minis are done. */
+const MINIS = {
+  show:true,
+  eyebrow:"Limited spots · January",
+  title:"Valentine's <em>Minis</em>",
+  text:"Short sessions booked in January, so your photos and prints are ready before February 14.",
+  bullets:["Couples, solo glam, or you and your car","20-minute session, 8 edited photos","Photos ready in time for Valentine's Day","$50 deposit holds your spot"],
+  cta:"Book your mini"
+};
 
-/* Replace each pending quote with the client's real words once you have them.
-   Set pending:false when it's real. */
-const TESTIMONIALS = [
-  {quote:"Quote from Priminal Auto Styling goes here.", name:"Owner, Priminal Auto Styling", pending:true},
-  {quote:"Quote from Precision Vehicle Wraps goes here.", name:"Precision Vehicle Wraps", pending:true}
-];
+/* SESSION TYPES in the booking form */
+const SESSION_TYPES = ["Events & Motorsports","Car + Owner","Headshots","Glamour & Boudoir","Valentine's mini session","Something else"];
 
-/* Journal posts. Categories: "Alberta News", "Marketing Tips", "Behind the Lens".
-   For news posts, link your sources at the end of the post. */
+/* JOURNAL POSTS. Categories: "Session Guides", "Behind the Lens", "Drift Season". */
 const POSTS = [
   {
-    slug:"show-your-face", cat:"Marketing Tips", date:"2026-11-03", read:"4 min",
-    title:"Why your shop page needs your face on it",
-    excerpt:"Customers pick the shop they already feel like they know. Here's how to get comfortable on camera without turning into an influencer.",
+    slug:"prep-your-car", cat:"Session Guides", date:"2026-12-09", read:"4 min",
+    title:"How to prep your car for a photoshoot",
+    excerpt:"A clean car photographs twice as well. Here's what to do the day before, the morning of, and what to leave alone.",
     body:`
-<p>Most shop pages in Edmonton look the same: a finished car, a logo, a caption with hashtags. The work is great. The problem is that nobody can tell who did it.</p>
-<p>People don't hand their car keys to a logo. They hand them to a person they trust. The fastest way to build that trust online is to let customers see you before they ever walk in.</p>
-<h2>Start small</h2>
+<p>The camera sees everything. Water spots, brake dust and a dusty dash all show up, especially in a high-contrast edit. A little prep goes a long way.</p>
+<h2>The day before</h2>
 <ul>
-<li><strong>Hands first.</strong> If you're not ready to talk to the camera, film your hands doing the work. It's still you, and it shows skill.</li>
-<li><strong>Voice next.</strong> Narrate one install a week. Thirty seconds of "here's what we're doing and why" beats a silent montage.</li>
-<li><strong>Then your face.</strong> One short clip a week answering a question customers ask you at the counter.</li>
+<li><strong>Full wash and dry.</strong> Pay extra attention to wheels and tires. They take up more of the frame than you think.</li>
+<li><strong>Clean the glass inside and out.</strong> Streaks catch the light at golden hour.</li>
+<li><strong>Clear out the interior.</strong> Chargers, receipts and air fresheners all come out, even if we're only shooting the outside.</li>
 </ul>
-<h2>Answer the counter questions</h2>
-<p>Keep a note on your phone of every question a customer asks in a week. Each one is a video. "How long does PPF take?" "Will tint pass inspection?" "Why does a ceramic coat cost what it does?" You already know the answers. Now you have a content calendar.</p>
-<h2>Consistency beats polish</h2>
-<p>A phone, decent light and a clean background are enough. One honest clip a week will do more for your shop than one perfect video a quarter.</p>`
-  },
-  {
-    slug:"gbp-checklist", cat:"Marketing Tips", date:"2026-10-27", read:"5 min",
-    title:"The 10-minute Google Business Profile tune-up",
-    excerpt:"Your Google profile is often the first thing a customer sees. A quick checklist to make sure it's working for you.",
-    body:`
-<p>When someone in Edmonton searches "window tint near me," your Google Business Profile shows up before your website does. For a lot of shops, it's the whole first impression.</p>
-<h2>The checklist</h2>
-<ol>
-<li><strong>Hours.</strong> Correct, including holiday hours. Nothing loses a customer faster than showing up to a locked door.</li>
-<li><strong>Primary category.</strong> Pick the most specific one that fits, like "Window tinting service" over "Auto repair shop."</li>
-<li><strong>Services list.</strong> Add every service with a short description. These help you show up for more searches.</li>
-<li><strong>Photos.</strong> Add new photos every week. Real work, real shop, real people. Skip stock images.</li>
-<li><strong>Reviews.</strong> Reply to every one, good or bad, within a few days.</li>
-<li><strong>Posts.</strong> Share an update or offer at least twice a month.</li>
-</ol>
-<h2>Make asking for reviews a habit</h2>
-<p>Create a short review link from your profile and keep it as a QR code at the counter. Ask at pickup, when the customer is looking at their car and feeling good about it. That moment is when people say yes.</p>`
-  },
-  {
-    slug:"winter-shooting", cat:"Behind the Lens", date:"2026-10-20", read:"4 min",
-    title:"Shooting cars in an Alberta winter",
-    excerpt:"Short days, salt spray and minus thirty. How to keep creating content through the off season.",
-    body:`
-<p>Alberta winters cut your daylight in half and cover every car in salt. A lot of shops go quiet online from November to March. That's exactly why it's a good time to keep posting: there's less noise and your customers are still scrolling.</p>
-<h2>Use the dark</h2>
-<p>Golden hour comes early in winter, and blue hour right after it is perfect for car shots. Taillights, headlights and shop lights all pop against a deep blue sky. You don't need to wait for summer to get great images.</p>
-<h2>Move it inside</h2>
+<h2>The morning of</h2>
 <ul>
-<li>Shop content is winter content. Installs, wraps, tint and detail work all happen indoors.</li>
-<li>Clean up one corner of the shop as a dedicated shooting spot with consistent lighting.</li>
-<li>Film the process, not just the result. Winter is a great time for longer before-and-after stories.</li>
+<li>Bring a quick detailer spray and a few microfibre towels for touch-ups on location.</li>
+<li>Skip the tire shine that slings. A satin dressing looks better on camera.</li>
+<li>Show up with a full-ish tank. We may move between spots.</li>
 </ul>
-<h2>Protect your gear</h2>
-<p>Keep batteries warm in an inside pocket and bring spares. When you come back inside, leave your camera in its bag for a while so condensation forms on the bag, not on the lens.</p>`
+<h2>Bring yourself too</h2>
+<p>For Car + Owner sessions, wear something that suits the build. Solid colours work best, and avoid big logos unless they're part of the story.</p>`
   },
   {
-    slug:"alberta-news-template", cat:"Alberta News", date:"2026-11-01", read:"2 min",
-    title:"Alberta car scene roundup: November",
-    excerpt:"Sample layout for your monthly news roundup. Replace with real stories and link your sources.",
+    slug:"what-to-wear-headshots", cat:"Session Guides", date:"2026-12-05", read:"3 min",
+    title:"What to wear for your headshots",
+    excerpt:"Simple choices make the biggest difference. A quick guide to clothes, colours and what to bring.",
     body:`
-<p><em>This is a template for your monthly Alberta roundup. Replace each section with real news and link the source at the bottom.</em></p>
-<h2>Events</h2>
-<p>Upcoming meets, shows and track days around Edmonton, Calgary and Red Deer. Include dates, locations and a link to the organizer.</p>
-<h2>Rules and regulations</h2>
-<p>Changes to Alberta rules that affect drivers and shops, like inspection, tint or registration updates. Link the official government source.</p>
-<h2>Local shops</h2>
-<p>New shops opening, shops expanding, and standout builds from the community. Tag the shops when you share the post.</p>
-<h2>Sources</h2>
-<p>List each source with a link here.</p>`
+<p>Your headshot should look like you on a good day. The best way to get there is to keep it simple.</p>
+<h2>Clothes</h2>
+<ul>
+<li><strong>Solid colours</strong> over busy patterns. Patterns pull the eye away from your face.</li>
+<li><strong>Something that fits well</strong> and that you'd actually wear in your work.</li>
+<li><strong>Bring a second option</strong> so we can switch up the look in the same session.</li>
+</ul>
+<h2>The day of</h2>
+<ul>
+<li>Get some sleep and drink water. It shows.</li>
+<li>Bring lip balm, a comb and blotting papers.</li>
+<li>If you wear glasses daily, bring them. We'll get shots with and without.</li>
+</ul>
+<h2>Relax</h2>
+<p>Most people say they're not photogenic. Almost everyone is, with the right direction. That part's my job.</p>`
+  },
+  {
+    slug:"winter-car-shoots", cat:"Behind the Lens", date:"2026-11-20", read:"3 min",
+    title:"Why winter is a good time for a car shoot",
+    excerpt:"Short days and cold air make for some of the best light of the year. Here's how we make it work.",
+    body:`
+<p>Most people park their car shoots until summer. But Alberta winters have their own kind of magic for car photos.</p>
+<h2>Blue hour comes early</h2>
+<p>The sun sets early, and the blue hour right after it is perfect for cars. Headlights, taillights and city lights pop against a deep blue sky, and you don't need to stay out late to catch it.</p>
+<h2>Indoor options</h2>
+<p>Parkades, garages and studio space make winter shoots comfortable and controlled. Clean concrete and moody lighting suit a high-contrast edit perfectly.</p>
+<h2>Less competition</h2>
+<p>Winter is a quieter season, so it's easier to book the date you want and have your photos ready to post before car season starts.</p>`
   }
 ];
 
@@ -908,152 +578,134 @@ const POSTS = [
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmtDate = d => new Date(d+"T12:00:00").toLocaleDateString("en-CA",{month:"short",day:"numeric",year:"numeric"});
+const photo = (g,n) => `images/portfolio/${g.folder}/${n}.jpg`;
 
-/* Placeholder art: a dark frame with a red light streak, drawn per tile so each looks different */
 function placeholderArt(seed){
   let h=0; for(const ch of seed) h=(h*31+ch.charCodeAt(0))>>>0;
-  const y=25+(h%50), angle=-12+(h%24), w=40+(h%40), glow=(h%3)+1;
-  return `background:
-    radial-gradient(ellipse ${w}% 6% at ${30+(h%40)}% ${y}%, rgba(225,6,0,.55), transparent 70%),
-    linear-gradient(${angle}deg, transparent ${y-1}%, rgba(225,6,0,.${glow+4}) ${y}%, transparent ${y+1}%),
-    radial-gradient(circle at ${h%100}% 100%, #1d1d21, #0b0b0c 70%);`;
+  const y=25+(h%50), angle=-12+(h%24), w=40+(h%40);
+  return `background:radial-gradient(ellipse ${w}% 6% at ${30+(h%40)}% ${y}%, rgba(225,6,0,.55), transparent 70%),linear-gradient(${angle}deg, transparent ${y-1}%, rgba(225,6,0,.6) ${y}%, transparent ${y+1}%),radial-gradient(circle at ${h%100}% 100%, #1d1d21, #0b0b0c 70%);`;
 }
 
-function tile(p){
-  if(p.sound){
-    return `<figure class="tile tall"><video src="${esc(p.video)}"${p.img?` poster="${esc(p.img)}"`:''} controls playsinline preload="none" aria-label="${esc(p.title)} for ${esc(p.client)}"></video><figcaption><div><strong>${esc(p.title)}</strong><span>${esc(p.client)}</span></div></figcaption></figure>`;
+// Category cards
+const catCard = g => `<a class="cat" href="#gallery-${g.slug}"><div class="art" style="${placeholderArt(g.title)}"></div><img src="${photo(g,1)}" alt="" loading="lazy" onerror="this.remove()"><div class="cap"><div><span class="eyebrow">${esc(g.eyebrow)}</span><h3>${esc(g.title)}</h3></div><span class="go">View gallery →</span></div></a>`;
+document.querySelectorAll("[data-cats]").forEach(el=>el.innerHTML = GALLERIES.map(catCard).join(""));
+$("#footCats").innerHTML = GALLERIES.map(g=>`<li><a href="#gallery-${g.slug}">${esc(g.title)}</a></li>`).join("");
+
+// Gallery page
+let lbList=[], lbIndex=0;
+function showGallery(g){
+  $("#galEyebrow").textContent = g.eyebrow;
+  $("#galTitle").textContent = g.title;
+  $("#galIntro").textContent = g.intro;
+  $("#galCta").textContent = g.cta;
+  $("#galBook").dataset.session = g.title;
+  $("#galFull").hidden = !g.pixieset; if(g.pixieset) $("#galFull").href = g.pixieset;
+  $("#galOther").innerHTML = GALLERIES.filter(x=>x!==g).map(x=>`<a href="#gallery-${x.slug}">${esc(x.title)}</a>`).join("");
+  const ev=EVENT_GALLERIES.filter(e=>e.url);
+  $("#eventBox").hidden = !(g.slug==="drift" && ev.length);
+  $("#eventLinks").innerHTML = ev.map(e=>`<a class="btn ghost" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.name)}</a>`).join("");
+  const grid=$("#galGrid"), empty=$("#galEmpty");
+  grid.innerHTML=""; empty.hidden=true; lbList=[];
+  let loaded=0, done=0;
+  for(let n=1;n<=MAX_PHOTOS;n++){
+    const b=document.createElement("button"); b.type="button"; b.hidden=true; b.dataset.n=n;
+    const img=new Image(); img.alt=`${g.title} photo ${n}`; img.src=photo(g,n);
+    img.onload=()=>{b.hidden=false; loaded++; finish();};
+    img.onerror=()=>{b.remove(); finish();};
+    b.appendChild(img); b.addEventListener("click",()=>openLb(b)); grid.appendChild(b);
   }
-  const art = p.video
-    ? (p.img?`<img src="${esc(p.img)}" alt="">`:'') + `<video src="${esc(p.video)}"${p.img?` poster="${esc(p.img)}"`:''} autoplay muted loop playsinline preload="metadata" aria-label="${esc(p.title)} for ${esc(p.client)}"></video>`
-    : p.img
-    ? `<img src="${esc(p.img)}" alt="${esc(p.title)} for ${esc(p.client)}" loading="lazy">`
-    : `<div class="shot" style="${placeholderArt(p.title+p.client)}"></div><span class="swap">Photo placeholder</span>`;
-  return `<figure class="tile${p.wide?' wide':''}">${art}<figcaption><div><strong>${esc(p.title)}</strong><span>${esc(p.client)}</span></div><span class="tag">${esc(p.cat)}</span></figcaption></figure>`;
+  function finish(){ if(++done===MAX_PHOTOS && !loaded){ empty.hidden=false; empty.innerHTML=`<b>Photos coming soon</b>Upload photos to <code>images/portfolio/${esc(g.folder)}/</code> named 1.jpg, 2.jpg, 3.jpg and so on.`; } }
 }
-const withMedia = PORTFOLIO.filter(p=>p.img||p.video);
-function tierCard(t){
-  const price = t.price ? `<small>Starts at</small><b>${esc(t.price)}</b> /mo` : `<small>Pricing</small><b>Custom</b> quote`;
-  return `<div class="tier"><span class="lvl">${esc(t.name)}</span><div class="price">${price}</div><p>${esc(t.blurb)}</p><dl>${t.rows.map(r=>`<div><dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd></div>`).join("")}</dl><a class="btn ghost" href="#contact">Ask about ${esc(t.name)}</a></div>`;
+function openLb(b){
+  lbList=[...$("#galGrid").querySelectorAll("button:not([hidden]) img")];
+  lbIndex=lbList.indexOf(b.querySelector("img")); showLb(); $("#lightbox").hidden=false; $("#lbClose").focus();
 }
-function postCard(p){
-  return `<a class="post-card" href="#post-${p.slug}"><div class="meta"><span class="cat">${esc(p.cat)}</span><span>${fmtDate(p.date)}</span><span>${p.read}</span></div><h3>${esc(p.title)}</h3><p>${esc(p.excerpt)}</p><span class="more">Read →</span></a>`;
-}
-function filterButtons(el, cats, onPick){
-  el.innerHTML = ["All",...cats].map((c,i)=>`<button type="button" aria-pressed="${i===0}">${esc(c)}</button>`).join("");
-  el.addEventListener("click", e=>{
-    const b=e.target.closest("button"); if(!b) return;
-    el.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed", x===b));
-    onPick(b.textContent);
-  });
+function showLb(){ const i=lbList[lbIndex]; $("#lbImg").src=i.src; $("#lbImg").alt=i.alt; $("#lbCount").textContent=`${lbIndex+1} / ${lbList.length}`; }
+function stepLb(d){ lbIndex=(lbIndex+d+lbList.length)%lbList.length; showLb(); }
+$("#lbPrev").onclick=()=>stepLb(-1); $("#lbNext").onclick=()=>stepLb(1);
+$("#lbClose").onclick=()=>{$("#lightbox").hidden=true;};
+$("#lightbox").addEventListener("click",e=>{ if(e.target.id==="lightbox") $("#lightbox").hidden=true; });
+document.addEventListener("keydown",e=>{ if($("#lightbox").hidden) return; if(e.key==="Escape") $("#lightbox").hidden=true; if(e.key==="ArrowLeft") stepLb(-1); if(e.key==="ArrowRight") stepLb(1); });
+
+// Minis band
+if(MINIS.show){
+  $("#minisBand").hidden=false;
+  $("#minisEyebrow").textContent=MINIS.eyebrow;
+  $("#minisTitle").innerHTML=MINIS.title;
+  $("#minisText").textContent=MINIS.text;
+  $("#minisCta").textContent=MINIS.cta;
+  $("#minisList").innerHTML=MINIS.bullets.map(b=>`<li>${esc(b)}</li>`).join("");
 }
 
-const sorted = [...POSTS].sort((a,b)=>b.date.localeCompare(a.date));
+// Socials
+const liveSocials = SOCIALS.filter(s=>s.url);
+document.querySelectorAll("[data-socials]").forEach(el=>el.innerHTML = liveSocials.map(s=>`<a href="${esc(s.url)}" rel="noopener">${esc(s.name)}</a>`).join(""));
+$("#footSocials").innerHTML += liveSocials.map(s=>`<li><a href="${esc(s.url)}" rel="noopener">${esc(s.name)}</a></li>`).join("");
+const ig = SOCIALS.find(s=>s.name==="Instagram"&&s.url);
+document.querySelectorAll("[data-ig-link]").forEach(a=>{ if(ig) a.href=ig.url; else a.remove(); });
+if(MINIS_BOOKING_URL){
+  const cta=$("#minisCta"); cta.href=MINIS_BOOKING_URL; cta.target="_blank"; cta.rel="noopener"; cta.removeAttribute("data-session");
+  $("#minisLinkRow").hidden=false; $("#minisLink").href=MINIS_BOOKING_URL; $("#minisLink").target="_blank";
+}
+if(CLIENT_GALLERY_URL){ $("#galleryLinkRow").hidden=false; $("#galleryLink").href=CLIENT_GALLERY_URL; }
 
-// Home
-function media(m, alt){
-  if(m.video) return (m.img?`<img src="${esc(m.img)}" alt="">`:'')+`<video src="${esc(m.video)}"${m.img?` poster="${esc(m.img)}"`:''} autoplay muted loop playsinline preload="metadata" aria-label="${esc(alt)}"></video>`;
-  if(m.img) return `<img src="${esc(m.img)}" alt="${esc(alt)}" loading="lazy">`;
-  return `<div class="shot" style="position:absolute;inset:0;${placeholderArt(alt)}"></div>`;
-}
-function caseCard(c){
-  return `<a class="case" href="#project-${c.slug}"><div class="cover">${media(c.thumb||c.cover||{}, c.client)}</div><div class="body"><div class="tags">${c.services.map(x=>`<span>${esc(x)}</span>`).join("")}</div><h3>${esc(c.client)}</h3><p>${esc(c.summary)}</p><span class="more">Project details →</span></div></a>`;
-}
-$("#homeCases").innerHTML = PROJECTS.map(caseCard).join("");
-document.querySelectorAll("[data-cases]").forEach(el=>{
-  const list = PROJECTS.filter(c=>c.services.includes(el.dataset.cases));
-  el.innerHTML = list.map(caseCard).join("");
+// Booking form options + preselect from buttons
+$("#f-session").innerHTML = SESSION_TYPES.map(t=>`<option>${esc(t)}</option>`).join("");
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-session]"); if(!a) return;
+  const opt=[...$("#f-session").options].find(o=>o.value===a.dataset.session);
+  if(opt) $("#f-session").value=opt.value;
 });
-$("#logoStrip").innerHTML = `<span class="lbl">Shops we work with</span>` + LOGOS.map(l=>`<img src="${esc(l.img)}" alt="${esc(l.name)}" onerror="this.outerHTML='<span class=&quot;word&quot;>${esc(l.name)}</span>'">`).join("");
-$("#homeGrid").innerHTML = (withMedia.length?withMedia:PORTFOLIO).slice(0,5).map(tile).join("");
-$("#tiersContent").innerHTML = TIERS.content.map(tierCard).join("");
-$("#tiersSocial").innerHTML = TIERS.social.map(tierCard).join("");
-$("#tiersAds").innerHTML = TIERS.ads.map(tierCard).join("");
-document.querySelectorAll("[data-price]").forEach(el=>{const k=PRICING[el.dataset.price]; el.textContent=`Starts at ${k.from}${k.label}`;});
-document.querySelectorAll("[data-terms]").forEach(el=>el.textContent=PRICING.terms);
-document.querySelectorAll("[data-bundle]").forEach(el=>el.innerHTML=`<div><p class="eyebrow">Best value</p><h3>Total Social + Ads</h3><p>Everything in social media management plus full Meta and Instagram ad campaign management, with one report covering organic and paid. Ad spend billed separately.</p></div><div class="price"><small>Starts at</small><b>${esc(PRICING.bundle.from)}</b> /mo<small style="margin-top:6px;color:var(--red)">${esc(PRICING.bundle.save)}</small></div>`);
-const clientHTML = CLIENTS.map(c=>`<div class="client"><span class="what">${esc(c.what)}</span><h3>${esc(c.name)}</h3><p>${esc(c.text)}</p></div>`).join("");
-$("#clientList2").innerHTML = clientHTML;
-if(TEAM.length){
-  $("#team").hidden = false;
-  $("#teamList").innerHTML = TEAM.map(m=>`<div class="client">${m.img?`<img src="${esc(m.img)}" alt="${esc(m.name)}" style="aspect-ratio:1;object-fit:cover;width:100%;margin-bottom:8px">`:""}<span class="what">${esc(m.role)}</span><h3>${esc(m.name)}</h3><p>${esc(m.bio||"")}</p></div>`).join("");
-}
-/* Testimonials stay hidden until at least one has pending:false */
-const realQuotes = TESTIMONIALS.filter(t=>!t.pending);
-if(realQuotes.length) $("#testimonials").hidden = false;
-$("#quoteList").innerHTML = realQuotes.map(t=>`<blockquote class="${t.pending?'pending':''}"><p>${t.pending?'':'“'}${esc(t.quote)}${t.pending?'':'”'}</p><footer>${esc(t.name)}</footer></blockquote>`).join("");
-$("#homePosts").innerHTML = sorted.slice(0,3).map(postCard).join("");
-
 
 // Journal
-function renderPosts(cat){ $("#allPosts").innerHTML = (cat==="All"?sorted:sorted.filter(p=>p.cat===cat)).map(postCard).join(""); }
-filterButtons($("#postFilters"), [...new Set(POSTS.map(p=>p.cat))], renderPosts);
+const sorted=[...POSTS].sort((a,b)=>b.date.localeCompare(a.date));
+const postCard = p => `<a class="post-card" href="#post-${p.slug}"><div class="meta"><span class="cat-l">${esc(p.cat)}</span><span>${fmtDate(p.date)}</span><span>${p.read}</span></div><h3>${esc(p.title)}</h3><p>${esc(p.excerpt)}</p><span class="more">Read →</span></a>`;
+$("#homePosts").innerHTML = sorted.slice(0,3).map(postCard).join("");
+function renderPosts(cat){ $("#allPosts").innerHTML=(cat==="All"?sorted:sorted.filter(p=>p.cat===cat)).map(postCard).join(""); }
+const pf=$("#postFilters"), cats=[...new Set(POSTS.map(p=>p.cat))];
+pf.innerHTML=["All",...cats].map((c,i)=>`<button type="button" aria-pressed="${i===0}">${esc(c)}</button>`).join("");
+pf.addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; pf.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b)); renderPosts(b.textContent);});
 renderPosts("All");
 
 // Router
-const VIEWS = ["home","content","social","advertising","about","journal","contact"];
+const VIEWS=["home","portfolio","about","journal","book"];
 function route(){
-  const hash = location.hash.slice(1) || "home";
-  let view = VIEWS.includes(hash) ? hash : "home";
-  if(hash.startsWith("project-")){
-    const c = PROJECTS.find(x=>"project-"+x.slug===hash);
-    if(c){
-      view="project";
-      $("#projectBody").innerHTML = `<a class="back" href="#home">← Home</a>
-        <p class="eyebrow" style="margin-top:32px">Project · ${esc(c.client)}</p>
-        <h1>${esc(c.title)}</h1>
-        <p class="lede">${esc(c.summary)}</p>
-        <dl class="facts"><div><dt>Client</dt><dd>${esc(c.client)}</dd></div><div><dt>Services</dt><dd>${esc(c.services.join(", "))}</dd></div><div><dt>Since</dt><dd>${esc(c.since)}</dd></div></dl>
-        ${c.cover?`<div class="hero-media">${media(c.cover, c.client)}</div>`:`<div style="height:40px"></div>`}
-        <div class="cols"><h2>The challenge</h2><div><p>${esc(c.challenge)}</p></div></div>
-        <div class="cols"><h2>What we did</h2><div><ul>${c.approach.map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div></div>
-        ${c.gallery&&c.gallery.length?`<div class="cols"><h2>The work</h2><div class="grid">${c.gallery.map(g=>tile(g)).join("")}</div></div>`:""}
-        <div class="cols"><h2>Where it's headed</h2><div><p>${esc(c.status)}</p></div></div>
-        <div class="post-end"><span class="mute">Want this for your shop?</span><a class="btn" href="#contact">Get a free audit</a></div>`;
-    }
+  const hash=location.hash.slice(1)||"home";
+  let view=VIEWS.includes(hash)?hash:"home", nav=view;
+  if(hash.startsWith("gallery-")){
+    const g=GALLERIES.find(x=>"gallery-"+x.slug===hash);
+    if(g){ view="gallery"; nav="portfolio"; showGallery(g); }
   }
   if(hash.startsWith("post-")){
-    const p = POSTS.find(x=>"post-"+x.slug===hash);
-    if(p){
-      view="post";
-      $("#postBody").innerHTML = `<a class="back" href="#journal">← Journal</a><p class="eyebrow" style="margin-top:32px">${esc(p.cat)}</p><h1>${esc(p.title)}</h1><p class="meta">${fmtDate(p.date)} · ${p.read} read · By Shlee Reilly</p>${p.body}<div class="post-end"><span class="mute">Want this done for your shop?</span><a class="btn" href="#contact">Get a free audit</a></div>`;
+    const p=POSTS.find(x=>"post-"+x.slug===hash);
+    if(p){ view="post"; nav="journal";
+      $("#postBody").innerHTML=`<a class="back" href="#journal">← Journal</a><p class="eyebrow" style="margin-top:32px">${esc(p.cat)}</p><h1>${esc(p.title)}</h1><p class="meta">${fmtDate(p.date)} · ${p.read} read · By Shlee Reilly</p>${p.body}<div class="post-end"><span class="mute">Ready for your session?</span><a class="btn" href="#book">Book a session</a></div>`;
     }
   }
-  document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active", v.id==="view-"+view));
-  document.querySelectorAll("[data-nav]").forEach(a=>{
-    const on = a.dataset.nav===view || (view==="post" && a.dataset.nav==="journal");
-    on ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current");
-  });
+  document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id==="view-"+view));
+  document.querySelectorAll("[data-nav]").forEach(a=>a.dataset.nav===nav?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
   $("#mainNav").classList.remove("open"); $("#menuToggle").setAttribute("aria-expanded","false");
+  $("#lightbox").hidden=true;
   window.scrollTo(0,0);
 }
-window.addEventListener("hashchange", route);
+window.addEventListener("hashchange",route);
 route();
 
-// Mobile menu
-$("#menuToggle").addEventListener("click", ()=>{
-  const open = $("#mainNav").classList.toggle("open");
-  $("#menuToggle").setAttribute("aria-expanded", open);
-});
+$("#menuToggle").addEventListener("click",()=>{const o=$("#mainNav").classList.toggle("open"); $("#menuToggle").setAttribute("aria-expanded",o);});
 
 // Contact form: posts to Formspree once YOUR_FORM_ID is replaced
-$("#contactForm").addEventListener("submit", async e=>{
+$("#contactForm").addEventListener("submit",async e=>{
   e.preventDefault();
   const form=e.target, note=$("#formNote");
-  if(form.action.includes("YOUR_FORM_ID")){
-    note.className="form-note";
-    note.textContent="This form isn't connected yet. Please email hello@midnightfuelmedia.com for now.";
-    return;
-  }
+  if(form.action.includes("YOUR_FORM_ID")){ note.className="form-note"; note.textContent="This form isn't connected yet. Please email hello@midnightfuelmedia.com for now."; return; }
   note.textContent="Sending...";
   try{
-    const r = await fetch(form.action,{method:"POST",body:new FormData(form),headers:{Accept:"application/json"}});
+    const r=await fetch(form.action,{method:"POST",body:new FormData(form),headers:{Accept:"application/json"}});
     if(!r.ok) throw 0;
     form.reset(); note.className="form-note ok"; note.textContent="Got it. I'll be in touch within two business days.";
-  }catch{
-    note.className="form-note"; note.textContent="That didn't send. Please email hello@midnightfuelmedia.com instead.";
-  }
+  }catch{ note.className="form-note"; note.textContent="That didn't send. Please email hello@midnightfuelmedia.com instead."; }
 });
-document.getElementById("yr").textContent = new Date().getFullYear();
+document.getElementById("yr").textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
